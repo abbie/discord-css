@@ -12,9 +12,6 @@
 	:is(form, form > div) {
 		& > div[class*="channelBottomBarArea"] {
 			--custom-channel-textarea-text-area-height: 44px;
-			div[class*="attachWrapper_"] {
-				padding: 6px;
-			}
 			div[class*="attachButton"] > div[class*="icon"] {
 				padding: 10px !important;
 			}
