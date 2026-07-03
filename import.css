@@ -187,7 +187,7 @@
 		display: none;
 	}
 
-	:is(div[aria-label="Members"], div[class*="members_"] > div[role="list"][aria-label]) > div:not([class], [role], [aria-label], [aria-role]):has(> div > div[class*="openOnHover"]) {
+	:is(div[aria-label="Members"], div[class*="members_"] > div[role="list"][aria-label]) > div > div:not([class], [role], [aria-label], [aria-role]):has(> div > div[class*="openOnHover"]) {
 		display: none;
 	}
 }
