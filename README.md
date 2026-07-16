@@ -33,6 +33,7 @@ Place the following into Vencord's QuickCSS:
 	--\\--hide-profile-effects: true;
 	--\\--hide-avatar-decorations: false;
 	--\\--hide-gradient-glow-usernames: true;
+	--\\--hide-user-notes: false;
 	--\\--hide-server-boost-goal: true;
 	--\\--hide-server-activity: true;
 	--\\--hide-user-activity: true;
