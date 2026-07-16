@@ -157,6 +157,10 @@
 	[class*="profileEffects"] { display: none; }
 }
 
+@container style(--\\--hide-profile-frames: true) {
+	[class*="profileFrameContainer"] { display: none; }
+}
+
 @container style(--\\--hide-avatar-decorations: true) {
 	[class*="avatarDecoration"] { display: none; }
 }

@@ -31,6 +31,7 @@ Place the following into Vencord's QuickCSS:
 	--\\--hide-nameplates: true;
 	--\\--hide-guild-tags: true;
 	--\\--hide-profile-effects: true;
+	--\\--hide-profile-frames: true;
 	--\\--hide-avatar-decorations: false;
 	--\\--hide-gradient-glow-usernames: true;
 	--\\--hide-user-notes: false;
