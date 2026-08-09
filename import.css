@@ -146,7 +146,7 @@
 }
 
 @container style(--\\--hide-guild-tags: true) {
-	span[class*="guildTagContainer"] /* user profile & mini profile popout */,
+	div[class*="usernameAndPronounsRow"] > span:has(span[class*="chipletContainerInner"][class*="guildTag"]) /* user profile & mini profile popout */,
 	span[class*="chipletContainerInner"][class*="clanTag"] /* member list (server & DM) */,
 	span:has(> span[class*="clanTagChiplet"]) /* chat message */ {
 		display: none;
