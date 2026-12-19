@@ -1,5 +1,11 @@
 ## FAQ
 
+**Q**: Will you continue supporting this / something similar for [one of the 100 Discord Phoenix plugin frameworks]?
+
+**A**: Someone will probably tell a robot to do it before I care enough. If not, I'll tell a robot to do it and update this repository if I don't hate what the robot concocted. Otherwise, you can tell the robot to do it.
+
+---
+
 **Q**: Why is there no option to hide **Display Name Styles**?
 
 **A**: You can disable them in Discord's settings: `Settings` > `Accessibility` > `Display Name Styles`
