@@ -206,6 +206,10 @@
 	section > div[class*="activityPanel"] { display: none; }
 }
 
+@container style(--\\--hide-quest-bar: true) {
+	div[data-testid='quest-bar-container'] { display: none; }
+}
+
 @container style(--\\--hide-context-menu-quick-reactions: true) {
 	[data-popover-layer="true"] div[role="menu"] :is([id*="message-quickreact"], [id*="message-actions-quickreact"]) {
 		display: none;

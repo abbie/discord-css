@@ -44,6 +44,7 @@ Place the following into Vencord's QuickCSS:
 	--\\--hide-server-boost-goal: true;
 	--\\--hide-server-activity: true;
 	--\\--hide-user-activity: true;
+	--\\--hide-quest-bar: true;
 	--\\--hide-context-menu-quick-reactions: true;
 	--\\--hide-hover-quick-reactions: false;
 	--\\--hide-back-forward-buttons: true;
